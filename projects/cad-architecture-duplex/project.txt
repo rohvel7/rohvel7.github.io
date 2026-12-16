@@ -1,0 +1,21 @@
+# What each line means: see projects/_template/project.txt
+
+title: CAD Architecture: Duplex
+date: 2025
+tags: architecture, competition, single-day project
+cover: cad-arch-duplex.jpg
+featured: no
+
+== text ==
+CAD Architecture is a competition within the Technology Student Association in which students are challenged to develop a solution to an architectural prompt in a limited amount of time, and deliver a series of architectural drawings.
+
+This was my third attempt at the competition, at the PA TSA States Conference in Seven Springs, PA. I used Autodesk Revit.
+
+The prompt was to design a "duplex" on a given property with an existing single family home. There were some specifications as to how many bedrooms, bathrooms, etc... there should be.
+
+This was my submission, made in 3.5 hours. It proposes to expand the existing structure rather than replace it, creating two single-level homes stacked on top of one another.
+
+I scored 2nd place (out of ~40) at the Pennsylvania state conference.
+
+== media ==
+cad-arch-duplex.jpg

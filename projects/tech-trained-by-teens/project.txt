@@ -1,0 +1,15 @@
+# What each line means: see projects/_template/project.txt
+
+title: Tech Trained by Teens
+date: 2024
+tags: graphic design, commissioned
+cover: tech-trained-by-teens-2.jpg
+featured: no
+
+== text ==
+Branding materials developed for a local student-led nonprofit organization. Accepted but unfortunately never implemented.
+
+== media ==
+tech-trained-by-teens-2.jpg
+
+tech-trained-by-teens-1.jpg

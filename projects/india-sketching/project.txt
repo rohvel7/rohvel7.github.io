@@ -1,0 +1,15 @@
+# What each line means: see projects/_template/project.txt
+
+title: India Sketching
+date: 2026
+tags: sketching
+featured: no
+
+== text ==
+# TODO: a sentence or two about these sketches (or leave this empty)
+
+== media ==
+# The sketches, as a slideshow: add as many slide: lines as you have
+slide: india-sketching-1.jpg
+slide: india-sketching-2.jpg
+slide: india-sketching-3.jpg

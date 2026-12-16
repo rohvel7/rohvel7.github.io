@@ -1,0 +1,76 @@
+# =====================================================================
+#  NEW PROJECT TEMPLATE
+#
+#  1. Copy this whole _template folder and rename the copy, for example
+#     "steel-chair". Use lowercase letters, numbers and dashes only (no
+#     spaces). The folder name becomes the project's address:
+#     project.html?p=steel-chair
+#  2. Put the project's pictures, videos and PDFs in that folder.
+#  3. Fill in this file. Lines that start with # (like these) are notes
+#     for you; the website ignores them, so delete them or leave them.
+#  4. Add the folder name on its own line in projects/list.txt.
+#
+#  Tip: in VS Code, turn on View > Word Wrap (Alt+Z) so long lines wrap
+#  on screen instead of running off to the right.
+# =====================================================================
+
+title: project title could be long
+date: 2026
+tags: architecture, graphic design
+cover: cover.jpg
+featured: no
+
+# title     shown big at the top left. Long titles wrap onto more lines,
+#           and very long ones shrink a little.
+# date      the year, like 2026, or a range of years for a longer
+#           project, like 2024-2026, or 2024-present if it's ongoing.
+#           Shown under the tags. Sorts the
+#           all-projects page (newest first; projects from the same year
+#           keep their order in projects/list.txt), and a range counts
+#           in every year it covers on the date graph.
+# tags      separated by commas, spelled exactly as in projects/tags.txt
+# cover     the picture on the project's tile and home page card. It's
+#           also the first, full-width picture on the project page.
+#           No cover at all: the tile shows the title instead.
+# hover     optional: what the project's tile says when you hover over
+#           it (normally the title), like "hover: short story"
+# featured  yes = show this project in the home page carousel
+#           no  = only show it on the all-projects page
+#           Featured projects appear newest first. To pin one to a
+#           spot instead, use a number: "featured: 1" puts it first.
+
+
+== text ==
+here's the description of the project. it was a partnership between me and my one friend. we also worked with such and such company. we had a lot of fun but didn't sell anything. welp.
+
+here's the next thing I want to say about this project. a blank line starts a new paragraph. **two stars on each side** make words bold, *one star on each side* makes them italic, and [words in square brackets](https://example.com) right before a link in round brackets make a link.
+
+# If the text is long, the left side of the page scrolls on its own.
+# Pressing Enter once starts a new line (handy for poems); pressing it
+# twice (a blank line) starts a new paragraph.
+
+
+== media ==
+# One file per line, then a | and its caption. The caption is optional.
+# Files right next to each other (no blank line between) sit side by
+# side in one row, all the same height. A blank line starts a new row.
+# Pictures can be .jpg .png .webp or .gif.
+#
+# A slideshow: start lines with "slide:". Slide lines right after each
+# other become one slideshow (arrows and dots, and each slide's caption):
+#   slide: poster-1.jpg | caption for the first poster
+#   slide: poster-2.jpg | caption for the second
+
+cover.jpg | here's the caption for the cover. delete this line if the cover has no caption.
+
+photo-1.jpg | here's the caption for the next image
+photo-2.jpg | here's a vertical image with a longer caption than normal.
+
+# More kinds of things you can add (remove the # to use one):
+# drawings.pdf | an embedded PDF. Put the PDF in this folder.
+# https://www.youtube.com/watch?v=XXXXXXXXXXX | a YouTube video. Paste its link.
+# https://vimeo.com/123456789 | a Vimeo video also works
+# https://docs.google.com/document/d/... | a Google Doc, shown on the page
+#   (Slides and Drive files work too; share them as "anyone with the link")
+# walkthrough.mp4 | a video file. Keep it under about 50 MB (GitHub refuses
+#   files over 100 MB); put anything bigger on YouTube instead.

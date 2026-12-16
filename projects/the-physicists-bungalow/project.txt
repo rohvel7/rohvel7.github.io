@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: The Physicist's Bungalow
+date: 2026
+tags: architecture, graphic design, single-day project
+cover: physicists-bungalow.jpg
+featured: yes
+
+== text ==
+When my interests in architecture and graphic design intersect, we get this. For a deep dive into the creative process, check out my substack [here](https://rohvel7.substack.com/p/the-physicists-bungalow-a-breakdown)!
+
+== media ==
+physicists-bungalow.jpg

@@ -1,0 +1,17 @@
+# What each line means: see projects/_template/project.txt
+
+title: CMU AIChE
+date: 2026
+tags: graphic design, commissioned, apparel
+cover: cmu-aiche-1.jpg
+featured: yes
+
+== text ==
+Asked to create some sample merchandise designs for the American Institute of Chemical Engineers at Carnegie Mellon University. Not all were ultimately produced, but they were interesting design studies.
+
+Each one explores layouts, styles, and styles that I've been experimenting with recently, including halftones, wide layout, technical diagrams, and vaporwave/Y2K.
+
+== media ==
+cmu-aiche-1.jpg
+
+cmu-aiche-2.jpg

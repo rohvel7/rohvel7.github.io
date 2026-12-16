@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: The M-35 to Milwaukee
+date: 2023-2024
+tags: fiction writing
+featured: no
+hover: short story
+
+== text ==
+Mr. Sawyer Dawkins, Senior Manager of Marketing, is a man whose life can be summed up in a single word: ambition. As he climbs the corporate ladder, he finds his mental fortitude being stretched, until soon enough, he finds he is no longer alone inside his head.
+
+== media ==
+# TODO: paste the Google Docs link here, on its own line

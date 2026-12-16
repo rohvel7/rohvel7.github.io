@@ -1,0 +1,15 @@
+# What each line means: see projects/_template/project.txt
+
+title: Bucklebeam Kandeel
+date: 2026
+tags: materials science, architecture, visual art
+cover: bucklebeam-kandeel-cover.jpg
+featured: yes
+
+== text ==
+The "kandeel" is a traditional paper lantern used in the Indian holiday Diwali. I had been wanting to do my own spin on a kandeel for a while, and this year I actually got around to it! Inspired by the mechanical meta-materials that we study in the MInEnS lab, this lantern introduces multi-stability: depending on what state it's in, the interaction with light and environment varies. I'm really satisfied with the end result, and I definitely want to do more physics-inspired variations on traditional art in the future!
+
+== media ==
+bucklebeam-kandeel-cover.jpg
+
+bucklebeam-kandeel-2.jpg

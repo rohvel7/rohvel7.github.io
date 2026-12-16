@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Moonfall
+date: 2022
+tags: fiction writing
+featured: no
+hover: short story
+
+== text ==
+When a man returns to a world he had isolated himself from, he finds it wildly different from the one he once knew. Finding no companions, he sets off alone to explore his vastly transformed habitat, and as the final moments of existence close in, and is forced to contemplate the question of whether the harsh truth of reality is one worth experiencing.
+
+== media ==
+https://docs.google.com/document/d/1vryRfSkfOpFnkEtgtdjdRiDYusfMb5UK_wIB0QThpSQ/edit?usp=sharing

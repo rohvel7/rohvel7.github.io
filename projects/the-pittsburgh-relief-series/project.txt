@@ -1,0 +1,19 @@
+# What each line means: see projects/_template/project.txt
+
+title: The Pittsburgh Relief Series
+date: 2023-2024
+tags: lasers, visual art
+cover: pittsburgh-relief.jpg
+featured: no
+
+== text ==
+Four layers of laser engraved and cut wood. Inspired by my hometown.
+
+== media ==
+pittsburgh-relief.jpg
+
+pittsburgh-relief-v1.jpg | Version 1, engraved on high quality Baltic Birch plywood (0.125"). Weight balanced by $2.00 in quarters.
+
+pittsburgh-relief-v2.jpg | Version 2, larger and darker in wood color. Designed a hidden compartment inside to add weights for balancing.
+
+pittsburgh-relief-v3.jpg | Version 3, smaller, circular, and borderless for ease of assembly.

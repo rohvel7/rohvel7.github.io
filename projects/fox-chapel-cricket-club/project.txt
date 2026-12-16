@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Fox Chapel Cricket Club
+date: 2021
+tags: graphic design
+cover: cricket-club.jpg
+featured: no
+
+== text ==
+A logo developed for the Fox Chapel Cricket Club, used in jerseys and branding.
+
+== media ==
+cricket-club.jpg

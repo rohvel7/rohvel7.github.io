@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: The Etruscan Shrew
+date: 2023
+tags: fiction writing
+featured: no
+hover: short story
+
+== text ==
+Célestin Ndiaye is a diplomat from a small West African country that no one has heard of and even fewer care about. In his attempts to bring prosperity to his home, he takes up a job as a diplomat, eventually making it to the United Nations, where he meets a man who promises the impossible: more time. While his new friend's gift to him is a miracle, he soon finds that it comes with its consequences.
+
+== media ==
+# TODO: paste the Google Docs link here, on its own line

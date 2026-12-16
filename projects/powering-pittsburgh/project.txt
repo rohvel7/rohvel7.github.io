@@ -1,0 +1,19 @@
+# What each line means: see projects/_template/project.txt
+
+title: Powering Pittsburgh
+date: 2021-2022
+tags: architecture, competition, collaborative
+cover: powering-pittsburgh.jpg
+featured: no
+
+== text ==
+Powering Pittsburgh was a competition I competed in for two years. In the competition, students are challenged to design sustainable solutions for the City of Pittsburgh regarding energy, urban architecture, transportation, and housing.
+
+The deliverables were a 10 minute presentation on our solution, and a physical representation of our solution.
+
+After competing in this project twice, we scored one first and one second place, totaling $3500 in total prize money, which was given to Fox Chapel's STEM education resources.
+
+== media ==
+powering-pittsburgh.jpg
+
+https://docs.google.com/presentation/d/1QQPUj4-T_lbZGRv3-Ru7r4OH4k74Mnlcr6ioOMWbfAo/present | Powering Pittsburgh 2022

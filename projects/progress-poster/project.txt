@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Progress Poster
+date: 2024
+tags: graphic design, single-day project
+cover: progress-poster.jpg
+featured: no
+
+== text ==
+One-day project. Inspired by work I found online.
+
+== media ==
+progress-poster.jpg

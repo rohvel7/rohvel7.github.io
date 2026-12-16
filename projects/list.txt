@@ -1,0 +1,69 @@
+# The projects on the website: one folder name per line.
+# Projects are sorted by date, newest first; ones from the same year keep
+# the order they have here. To hide a project
+# without deleting it, put a # at the start of its line.
+
+# --- architecture
+cascade-library
+the-physicists-bungalow
+powering-pittsburgh
+cad-architecture-rental-property
+cad-architecture-duplex
+cad-architecture-tiny-house
+cad-architecture-row-house
+bucklebeam-kandeel
+
+# --- graphic design: personal
+life-and-death
+the-rocket-series
+playing-cards
+bienvenue-au-marseille
+progress-poster
+sci-fi-book-cover
+hackney-after-hours
+
+# --- graphic design: commissioned and collaborative
+cmu-aiche
+she-innovates
+fcuf-jerseys
+uw-science-explorers
+collision-literary-magazine
+tapestry
+shadow-snakes
+pitt-bec
+ja-x-rohit
+fox-chapel-asian-cultural-club
+fox-chapel-cricket-club
+fox-chapel-black-student-union
+tech-trained-by-teens
+
+# --- writing: nonfiction
+kenyas-conservation-conflict
+an-exercise-in-sketching
+field-notes-from-india
+the-t-shirt-speech
+
+# --- writing: fiction
+pizza-paradox
+solarvore
+moonfall
+chronochem
+the-etruscan-shrew
+a-ford-in-your-future
+the-m-35-to-milwaukee
+the-butterfly-effect
+
+# --- laser work
+the-pittsburgh-relief-series
+cathy
+the-piano
+rainier
+happy-50th-birthday
+f1-keychains
+picture-frame
+
+# --- sketching
+korea-sketching
+seattle-sketching
+canada-ny-sketching
+india-sketching

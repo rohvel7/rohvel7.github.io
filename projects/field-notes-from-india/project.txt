@@ -1,0 +1,15 @@
+# What each line means: see projects/_template/project.txt
+
+title: Field Notes From India
+date: 2025
+tags: nonfiction writing
+cover: field-notes-from-india.jpg
+featured: no
+
+== text ==
+A freeform discussion on climate, architecture, and economy in India.
+
+[Read it on Substack](https://substack.com/@rohvel7/note/p-164094510)
+
+== media ==
+field-notes-from-india.jpg

@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Rainier
+date: 2025
+tags: lasers, visual art, commissioned
+cover: rainier.jpg
+featured: no
+
+== text ==
+A commissioned piece depicting Mount Rainier as seen from the University of Washington, Seattle.
+
+== media ==
+rainier.jpg

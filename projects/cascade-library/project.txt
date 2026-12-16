@@ -1,0 +1,70 @@
+# =====================================================================
+#  NEW PROJECT TEMPLATE
+#
+#  1. Copy this whole _template folder and rename the copy, for example
+#     "steel-chair". Use lowercase letters, numbers and dashes only (no
+#     spaces). The folder name becomes the project's address:
+#     project.html?p=steel-chair
+#  2. Put the project's pictures, videos and PDFs in that folder.
+#  3. Fill in this file. Lines that start with # (like these) are notes
+#     for you; the website ignores them, so delete them or leave them.
+#  4. Add the folder name on its own line in projects/list.txt.
+#
+#  Tip: in VS Code, turn on View > Word Wrap (Alt+Z) so long lines wrap
+#  on screen instead of running off to the right.
+# =====================================================================
+
+title: Cascade Library
+date: 2026
+tags: architecture, graphic design, single-day project
+cover: library.png
+featured: no
+
+# title     shown big at the top left. Long titles wrap onto more lines,
+#           and very long ones shrink a little.
+# date      the year, like 2026, or a range of years for a longer
+#           project, like 2024-2026. Shown under the tags. Sorts the
+#           all-projects page (newest first; projects from the same year
+#           keep their order in projects/list.txt), and a range counts
+#           in every year it covers on the date graph.
+# tags      separated by commas, spelled exactly as in projects/tags.txt
+# cover     the picture on the project's tile and home page card. It's
+#           also the first, full-width picture on the project page.
+# featured  yes = show this project in the home page carousel
+#           no  = only show it on the all-projects page
+#           Featured projects appear newest first. To pin one to a
+#           spot instead, use a number: "featured: 1" puts it first.
+
+
+== text ==
+So I went to Seattle a while back, and ended up walking around the University of Washington a few times. I was consistently in awe of how well the campus architecture complemented the beauty of the Pacific Northwest. So I made this, an imaginary building based on a real facility at UW.
+
+**I made this in one day.**
+
+And then I wrote a bit about the creative process for this piece:
+
+The joy of the one-day project comes in two forms that fundamentally contradict each other: completion and incompletion.
+
+I. Those who are creative and undisciplined know all too well the feeling of having scores of unfinished projects lined up, each started out of momentary zeal and later abandoned for one reason or another - realization of commitment, pursuits of perfection in vain, and most commonly, distraction by new projects. The gratification of starting and finishing something in one day is enough to reassure the undisciplined artist that yes, they are able to finish projects.
+
+II. This facade was originally going to be widescreen format, with another building to the right of the tree. Shadows of other buildings were supposed to make up the background before the tree line. The boughs of the tree were going to be textured. I could go on and on. This work is, in many ways, incomplete. And yet, it works. And there's a certain infuriating joy in being reminded that good - not perfect - is good enough.
+
+# If the text is long, the left side of the page scrolls on its own.
+# Pressing Enter once starts a new line (handy for poems); pressing it
+# twice (a blank line) starts a new paragraph.
+
+
+== media ==
+# One file per line, then a | and its caption. The caption is optional.
+# Files right next to each other (no blank line between) sit side by
+# side in one row, all the same height. A blank line starts a new row.
+# Pictures can be .jpg .png .webp or .gif.
+
+library.png
+
+# More kinds of things you can add (remove the # to use one):
+# drawings.pdf | an embedded PDF. Put the PDF in this folder.
+# https://www.youtube.com/watch?v=XXXXXXXXXXX | a YouTube video. Paste its link.
+# https://vimeo.com/123456789 | a Vimeo video also works
+# walkthrough.mp4 | a video file. Keep it under about 50 MB (GitHub refuses
+#   files over 100 MB); put anything bigger on YouTube instead.

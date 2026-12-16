@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-page="projects">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All projects · Rohit Velankar</title>
+  <meta name="description" content="Projects by Rohit Velankar, engineer and designer based in Pittsburgh.">
+  <script src="js/arrive.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/content.js" defer></script>
+  <script src="js/transitions.js" defer></script>
+  <script src="js/scrollbar.js" defer></script>
+  <script src="js/all-projects.js" defer></script>
+  <script src="js/timeline.js" defer></script>
+</head>
+<body class="projects-page">
+  <main class="stage">
+
+    <!-- LEFT: title and filters -->
+    <section class="side slides" aria-label="Filters">
+      <h1 class="page-title" data-step="1">all projects</h1>
+      <div class="title-rule" data-step="1"></div>
+
+      <div class="tools" data-step="3">
+        <h2 class="filter-label filter-label-date" id="date-label">filter by creation date</h2>
+        <p class="tl-hint"><span class="hint-click">double click</span><span class="hint-tap">double tap</span> to see all-time data</p>
+        <!-- graph, year ticks and the two handles are drawn by all-projects.js -->
+        <svg class="timeline" id="timeline" viewBox="0 55 115 45" role="group" aria-labelledby="date-label"></svg>
+
+        <h2 class="filter-label filter-label-tags" id="tags-label">filter by tags</h2>
+        <div class="tags" id="tags" role="group" aria-labelledby="tags-label"></div>
+      </div>
+    </section>
+
+    <div class="rule" aria-hidden="true"></div>
+
+    <!-- RIGHT: project grid (tiles come from the projects/ folder) -->
+    <section class="grid-area" aria-label="Projects">
+      <div class="grid-scroll slides" id="grid-scroll">
+        <p class="found" id="found" data-step="2" aria-live="polite"></p>
+        <div class="grid" id="grid" role="list"></div>
+      </div>
+      <p class="empty slides" id="empty" data-step="2" hidden>sorry... there are no projects matching this criteria<br>i'll lock in and make something dw</p>
+      <div class="scrollbar slides" id="scrollbar" data-step="2" aria-hidden="true"><div class="scrollbar-thumb" id="thumb"></div></div>
+      <div class="fade-bottom" aria-hidden="true"></div>
+      <a class="corner-link" href="index.html" data-transition="home" data-step="1"><span class="corner-label" data-step="1">return home</span></a>
+    </section>
+
+    <!-- PROJECT TIMELINE: opens when you double click the date graph (js/timeline.js) -->
+    <section class="tl-view" id="tl-view" aria-label="Project timeline">
+      <h2 class="tl-title">project timeline</h2>
+      <p class="tl-stats" id="tl-stats"></p>
+      <div class="tl-modes" role="group" aria-label="Break the projects down">
+        <button class="tag" type="button" data-mode="field" aria-pressed="true">by field</button>
+        <button class="tag" type="button" data-mode="context" aria-pressed="false">by context</button>
+      </div>
+      <div class="tl-legend" id="tl-legend"></div>
+      <svg class="tl-svg" id="tl-svg" viewBox="0 0 381 230.16" aria-hidden="true"></svg>
+      <div class="tl-readout" id="tl-readout" aria-live="polite"></div>
+      <p class="tl-note">*This is primarily just a fun tool for myself to see how my project<br>output has changed over time. Worth sharing though!</p>
+    </section>
+
+  </main>
+</body>
+</html>

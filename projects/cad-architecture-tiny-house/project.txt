@@ -1,0 +1,21 @@
+# What each line means: see projects/_template/project.txt
+
+title: CAD Architecture: Tiny House
+date: 2025
+tags: architecture, competition, single-day project
+cover: cad-arch-tiny-house.jpg
+featured: no
+
+== text ==
+CAD Architecture is a competition within the Technology Student Association in which students are challenged to develop a solution to an architectural prompt in a limited amount of time, and deliver a series of architectural drawings.
+
+This was my second attempt at the competition, and I used Autodesk Revit.
+
+The prompt was to design a "tiny house" that was under some maximum square footage, and there were some specifications as to how many bedrooms, bathrooms, etc... there should be.
+
+This was my submission, made in 2 hours, which proposes a single level open floorplan layout.
+
+I scored 3rd place (out of 6) at the regional conference.
+
+== media ==
+cad-arch-tiny-house.jpg

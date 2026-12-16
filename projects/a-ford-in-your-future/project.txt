@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: A Ford In Your Future
+date: 2023-2024
+tags: fiction writing
+featured: no
+hover: short story
+
+== text ==
+The piece comments on the ever-diminishing value given to workmanship and quality design by juxtaposing an automobile advertisement from the mid 20th century to the tragic narrative of a routine Martian mining colony operation one to two centuries from today.
+
+== media ==
+# TODO: paste the Google Docs link here, on its own line

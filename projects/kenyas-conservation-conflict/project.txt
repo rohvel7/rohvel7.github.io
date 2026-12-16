@@ -1,0 +1,15 @@
+# What each line means: see projects/_template/project.txt
+
+title: Kenya's Conservation Conflict
+date: 2025
+tags: nonfiction writing
+cover: kenya.jpg
+featured: no
+
+== text ==
+A piece I wrote for Pitt's Global Eyes Publication about environment and economy in Kenya.
+
+[Read it on Global Eyes](https://globaleyesmagazine.com/2025/11/12/kenyas-conservation-conflict)
+
+== media ==
+kenya.jpg | Image credit: Nation Media Group

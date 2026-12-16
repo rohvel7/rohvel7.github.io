@@ -1,0 +1,15 @@
+# What each line means: see projects/_template/project.txt
+
+title: She Innovates
+date: 2026
+tags: graphic design, commissioned, apparel, design club, collaborative
+cover: she-innovates-1.jpg
+featured: no
+
+== text ==
+She Innovates, an annual hackathon hosted by the University of Pittsburgh, approached Pitt Design Club for help with branding and merchandising. I had a lot of fun with this one, I will admit.
+
+== media ==
+she-innovates-1.jpg
+
+she-innovates-2.jpg

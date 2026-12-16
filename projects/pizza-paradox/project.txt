@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Pizza Paradox
+date: 2022
+tags: fiction writing
+featured: no
+hover: short story
+
+== text ==
+Ladies and Gentlemen, the future has arrived! And you can witness it right here in New York City, where, thanks to innovative new time travel technology, you can have a pizza delivered nearly instantaneously! But, when a delivery boy makes a blunder, the world is thrust into imbalance. Will he be able to correct his mistake and make his delivery before the pizza gets cold?
+
+== media ==
+https://docs.google.com/document/d/16ohZrJBs6dd6Wr_UdtfHU6w37Ay-3vznanlNPILq8TM/edit?usp=sharing

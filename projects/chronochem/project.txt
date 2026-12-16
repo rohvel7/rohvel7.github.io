@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: ChronoChem
+date: 2024
+tags: fiction writing
+featured: no
+hover: short story
+
+== text ==
+This piece follows a day in the life of Clarisse, a 120-year old woman who lives in a nursing home. As she is steered throughout her day by her young nurse and is visited by her grandson and his granddaughter, we explore what a society might look like where half the population collects social security.
+
+== media ==
+https://docs.google.com/document/d/162z9ERvduDoAS1UhrWMaIn4-PIjudowHpw74cxMpeDg/edit?usp=sharing

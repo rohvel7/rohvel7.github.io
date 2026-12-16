@@ -1,0 +1,1588 @@
+/* ============================================================
+   Rohit Velankar — home page
+   ------------------------------------------------------------
+   Every size is written in "design units" (--u), which are the
+   same units as the Inkscape file (381 × 230.16 page). One unit
+   scales with the window, so the page always fits one screen
+   with no scrolling, whatever the screen's height.
+   ============================================================ */
+
+/* Bundled stand-in for Century Gothic (TeX Gyre Adventor, free
+   GUST Font License). Visitors who have Century Gothic installed
+   still get Century Gothic. */
+@font-face {
+  font-family: "Adventor";
+  src: url("../fonts/texgyreadventor-regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Adventor";
+  src: url("../fonts/texgyreadventor-italic.otf") format("opentype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* 1 design unit: as big as possible while the whole 381 × 230.16 page still fits */
+  --u: min(calc(100vw / 381), calc(100vh / 230.16));
+  --ru: var(--u);                       /* unit for the right column */
+  --col-h: calc(230.16 * var(--u));     /* height of the left column */
+
+  --black: #000000;
+  --white: #ffffff;
+  --button: #3c3c3c;
+  --rule: #383838;
+
+  --font: "Century Gothic", "CenturyGothic", "Adventor", "URW Gothic", sans-serif;
+
+  /* Spring curves. pop = link/document pills (about 8% overshoot, kept
+     small so the pills never cross the divider line); soft = about me
+     (about 1% overshoot, barely any rebound). */
+  --pop: linear(0, 0.041, 0.144, 0.281, 0.429, 0.575, 0.707, 0.819, 0.909, 0.977, 1.026, 1.056, 1.073, 1.078, 1.076, 1.068, 1.058, 1.046, 1.035, 1.024, 1.015, 1.008, 1.002, 0.998, 0.996, 0.994, 0.994, 0.994, 0.995, 0.995, 0.996, 0.997, 1);
+  --soft: linear(0, 0.036, 0.121, 0.232, 0.352, 0.47, 0.578, 0.673, 0.754, 0.82, 0.874, 0.915, 0.947, 0.97, 0.986, 0.997, 1.004, 1.009, 1.011, 1.011, 1.011, 1.01, 1.009, 1.007, 1.006, 1.005, 1.004, 1.003, 1);
+}
+
+@supports (height: 100dvh) {
+  :root { --u: min(calc(100vw / 381), calc(100dvh / 230.16)); }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--black);
+  color: var(--white);
+}
+
+body {
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* The page itself: a 381 × 230.16 unit box, centered. Extra space
+   on very wide or tall screens is just more black. */
+.stage {
+  position: relative;
+  width: calc(381 * var(--u));
+  height: calc(230.16 * var(--u));
+  overflow: hidden;
+}
+
+:focus-visible {
+  outline: calc(0.5 * var(--u)) solid var(--white);
+  outline-offset: calc(0.8 * var(--u));
+}
+
+
+/* ---------- Left column ---------- */
+
+.intro-col {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(150.5 * var(--u));
+  height: var(--col-h);
+  overflow: hidden;
+  scrollbar-width: none;
+}
+.intro-col::-webkit-scrollbar { display: none; }
+.more-open .intro-col {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.intro-bar {
+  left: calc(146.3 * var(--u));
+  top: calc(13.9 * var(--u));
+  bottom: calc(13.9 * var(--u));
+  width: calc(1.64 * var(--u));
+}
+
+/* Name + buttons + about text move as one block. Closed, the block
+   is pushed down so the buttons sit near the bottom of the screen;
+   open, it springs up to the top and the about text shows below.
+   92.65 = top margin (10.32) + name-to-buttons height (65.49)
+           + bottom margin (16.84). */
+.intro {
+  position: absolute;
+  left: calc(12.6 * var(--u));
+  top: calc(10.32 * var(--u));
+  transform: translateY(calc(var(--col-h) - 92.65 * var(--u)));
+  transition: transform 770ms cubic-bezier(0.25, 1.05, 0.5, 1);
+  transition: transform 769ms var(--soft);
+}
+.about-open .intro { transform: translateY(0); }
+
+.name {
+  margin: 0;
+  font-size: calc(17.64 * var(--u));
+  line-height: 1;
+  font-style: italic;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.tagline {
+  margin: calc(4.66 * var(--u)) 0 0;
+  font-size: calc(6.35 * var(--u));
+  line-height: 1;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.nav {
+  margin-top: calc(8.37 * var(--u));
+  display: flex;
+  flex-direction: column;
+  gap: calc(4.07 * var(--u));
+}
+
+.nav-row {
+  position: relative;            /* pills measure their offset from this */
+  display: flex;
+  align-items: center;
+  gap: calc(4.5 * var(--u));
+  height: calc(6.777 * var(--u));
+}
+
+/* links / documents / about me */
+.nav-btn {
+  position: relative;
+  z-index: 2;                    /* above the pills, so they come out from behind it */
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45em;
+  height: calc(6.777 * var(--u));
+  padding: 0 0.52em 0 0.58em;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: calc(4.94 * var(--u));
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--white);
+  background: var(--button);
+  box-shadow: 0 0 calc(2.2 * var(--u)) rgba(255, 255, 255, 0.75);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 180ms ease, color 180ms ease, box-shadow 250ms ease, transform 140ms ease;
+}
+.btn-links { min-width: calc(19.74 * var(--u)); }
+.btn-docs  { min-width: calc(38.38 * var(--u)); }
+.btn-about { min-width: calc(35.03 * var(--u)); }
+
+.nav-btn:hover { background: #4a4a4a; }
+.nav-btn:active { transform: scale(0.93); }
+
+.nav-btn[aria-expanded="true"] {
+  color: var(--black);
+  background: var(--white);
+  box-shadow: 0 0 0 rgba(255, 255, 255, 0);
+}
+
+/* Arrows: drawn like the Inkscape "wide arrow" marker */
+.arrow {
+  flex: none;
+  width: 0.73em;
+  height: 0.365em;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 0.265;
+  transition: transform 520ms cubic-bezier(0.3, 1.2, 0.6, 1);
+  transition: transform 518ms var(--pop);
+}
+.nav-btn[aria-expanded="true"] .arrow { transform: rotate(180deg); }   /* → becomes ← */
+.btn-about .arrow,
+.btn-more .arrow { transform: rotate(90deg); }                          /* ↓ */
+.btn-about[aria-expanded="true"] .arrow,
+.btn-more[aria-expanded="true"] .arrow { transform: rotate(270deg); }   /* ↑ */
+.btn-more { min-width: calc(48.73 * var(--u)); }
+
+/* The three pop-out buttons */
+.pills {
+  display: flex;
+  gap: calc(4.5 * var(--u));
+}
+
+.pill {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  height: calc(6.777 * var(--u));
+  padding: 0 0.56em;
+  border-radius: 999px;
+  font-size: calc(4.94 * var(--u));
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--black);
+  text-decoration: none;
+  background: var(--c, #eee);
+  -webkit-tap-highlight-color: transparent;
+
+  /* closed: tucked behind its button (--from is set by main.js) */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(var(--from, 0px)) scale(0.6);
+  transition:
+    transform 230ms cubic-bezier(0.55, 0, 0.8, 0.2),
+    opacity 120ms linear 100ms,
+    visibility 0s linear 240ms,
+    filter 150ms ease;
+}
+
+/* open: shoot out with an overshoot, one after another */
+.nav-row.is-open .pill {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0) scale(1);
+  transition:
+    transform 520ms cubic-bezier(0.3, 1.2, 0.6, 1) calc(var(--i, 0) * 45ms),
+    opacity 100ms linear calc(var(--i, 0) * 45ms),
+    visibility 0s linear 0s,
+    filter 150ms ease;
+  transition:
+    transform 518ms var(--pop) calc(var(--i, 0) * 45ms),
+    opacity 100ms linear calc(var(--i, 0) * 45ms),
+    visibility 0s linear 0s,
+    filter 150ms ease;
+}
+.pill:hover { filter: brightness(0.93); }
+
+/* About text */
+.about {
+  width: calc(132.5 * var(--u));
+  margin-top: calc(6.68 * var(--u));
+  font-size: calc(5.29 * var(--u));
+  line-height: 1.4;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 150ms ease, visibility 0s linear 150ms;
+}
+.about p { margin: 0 0 1.4em; }
+.about p:last-child { margin-bottom: 0; }
+
+.about-open .about {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 500ms ease 200ms, visibility 0s;
+}
+
+/* "more about me" (inside the about text) */
+.more { margin-top: calc(7.36 * var(--u)); }
+
+.more-content {
+  margin-top: calc(7.68 * var(--u));
+  padding-bottom: calc(16.84 * var(--u));     /* same margin as below the buttons */
+  font-size: calc(5.29 * var(--u));
+  line-height: 1.5;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 150ms ease, visibility 0s linear 150ms;
+}
+.more-open .more-content {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 700ms ease 100ms, visibility 0s;
+}
+.more-section + .more-section { margin-top: calc(8.73 * var(--u)); }
+.more-heading {
+  margin: 0;
+  font: inherit;
+}
+.more-heading a,
+.more-list a {
+  color: inherit;
+  text-decoration: none;
+}
+.more-heading a:hover,
+.more-list a:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+.more-list {
+  list-style: none;
+  margin: 0 0 0 calc(10.58 * var(--u));
+  padding: 0;
+}
+.font-list .big { font-size: calc(7.36 * var(--u)); line-height: calc(9.2 * var(--u)); }
+.font-name {                       /* a drawing of a font's name, sized like text */
+  display: inline-block;
+  width: auto;
+  height: calc(var(--h) * 1em);
+  vertical-align: calc(var(--d) * 1em);
+}
+.font-list .small { font-size: calc(4.85 * var(--u)); line-height: calc(7.4 * var(--u)); }
+
+.playlist-row {
+  display: flex;
+  align-items: center;
+  gap: calc(5 * var(--u));
+}
+.playlist {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(1 * var(--u));
+  height: calc(6.777 * var(--u));
+  padding: 0 calc(1.25 * var(--u)) 0 0.58em;
+  border-radius: 999px;
+  font-size: calc(4.94 * var(--u));
+  line-height: 1;
+  color: var(--black);
+  text-decoration: none;
+  background: #1dda63;
+  transition: filter 150ms ease;
+}
+.playlist:hover { filter: brightness(0.92); }
+.playlist-icon {
+  width: calc(4.6 * var(--u));
+  height: calc(4.6 * var(--u));
+  fill: currentColor;
+}
+
+/* Divider line. It sits at a different spot on each page. When you
+   arrive from another page it starts at the old spot (hold-rule,
+   offset --rule-from, both set by arrive.js) and slides over. */
+.rule {
+  position: absolute;
+  top: calc(11.29 * var(--u));
+  width: calc(0.79 * var(--u));
+  height: calc(207.58 * var(--u));
+  background: var(--rule);
+  transition: transform 800ms cubic-bezier(0.65, 0, 0.35, 1);
+}
+.home .rule { left: calc(150.11 * var(--u)); }
+.projects-page .rule { left: calc(115.55 * var(--u)); }
+.project-page .rule { left: calc(141.66 * var(--u)); }
+html.hold-rule .rule { transform: translateX(calc(var(--rule-from) * var(--u))); }
+html.snap .rule,
+html.snap .corner-link { transition: none !important; }
+
+
+/* ---------- Right column: featured projects ---------- */
+
+.featured {
+  position: absolute;
+  left: calc(161.26 * var(--u));
+  top: 0;
+  width: calc(210.49 * var(--ru));
+  height: calc(230.16 * var(--ru));
+}
+
+.featured-title {
+  position: absolute;
+  left: calc(-0.22 * var(--ru));
+  top: calc(9.85 * var(--ru));
+  margin: 0;
+  font-size: calc(12.7 * var(--ru));
+  line-height: 1;
+  font-style: italic;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+/* The window the cards slide through. main.js moves the track one
+   project at a time (wheel, trackpad, swipe, dots) and loops forever. */
+.carousel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(31.54 * var(--ru));
+  bottom: 0;
+  overflow: hidden;
+  touch-action: pinch-zoom;   /* swipes here change projects instead of scrolling */
+}
+
+/* One step = card height (148.22) + gap (12.96) = 161.18 units.
+   --drag follows your finger while swiping on a touch screen. */
+.track {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(12.96 * var(--ru));
+  transform: translateY(calc(var(--i, 1) * -161.18 * var(--ru) + var(--drag, 0px)));
+  transition-property: transform;
+  transition-duration: 0ms;
+  transition-timing-function: cubic-bezier(0.22, 0.7, 0.2, 1);
+}
+
+.card {
+  display: block;
+  height: calc(148.22 * var(--ru));
+  border-radius: calc(4.82 * var(--ru));
+  overflow: hidden;
+  background: #1a1a1a;
+}
+.card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card:focus-visible {
+  outline-offset: calc(-1.2 * var(--ru));
+}
+
+/* Darkens the next card peeking in at the bottom. It starts fully
+   transparent at the bottom of the main card and reaches its
+   darkness where the next card begins, so a card sliding through
+   the gap fades instead of hitting a hard edge. 37.45 peek + 12.96 gap. */
+.fade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: calc(50.41 * var(--ru));
+  pointer-events: none;
+  background: linear-gradient(to top,
+    #000 0%,
+    rgba(0, 0, 0, 0.729) 22.3%,
+    rgba(0, 0, 0, 0.49) 74.3%,
+    rgba(0, 0, 0, 0) 100%);
+}
+
+/* Dots to the right of the cards: one per project */
+.dots {
+  position: absolute;
+  left: calc(212.69 * var(--ru));
+  top: calc(101.85 * var(--ru));
+  display: flex;
+  flex-direction: column;
+}
+
+.dot {
+  position: relative;
+  display: block;
+  width: calc(5.29 * var(--ru));
+  height: calc(5.29 * var(--ru));
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.dot::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(1.944 * var(--ru));
+  height: calc(1.944 * var(--ru));
+  margin: calc(-0.972 * var(--ru));
+  border-radius: 50%;
+  background: var(--white);
+  opacity: 0.377;
+  transition: opacity 200ms ease;
+}
+.dot:hover::before { opacity: 0.7; }
+.dot[aria-current="true"]::before { opacity: 1; }
+.dot:focus-visible { outline-offset: calc(-0.6 * var(--ru)); }
+
+/* Bottom-right button: "all projects..." on home, "return home" on
+   the projects page. Same spot and size on both, so it stays put
+   while the pages swap. --cu is the unit of whichever column it's in. */
+.corner-link {
+  position: absolute;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  width: calc(59.13 * var(--cu));
+  height: calc(12.27 * var(--cu));
+  padding: 0 calc(4.35 * var(--cu));
+  border-radius: 999px;
+  font-size: calc(8.47 * var(--cu));
+  line-height: 1;
+  font-style: italic;
+  white-space: nowrap;
+  color: var(--white);
+  text-decoration: none;
+  background: var(--button);
+  box-shadow: 0 0 calc(5 * var(--cu)) #000;
+  transition: background-color 180ms ease;
+}
+.corner-link:hover { background: #4a4a4a; }
+.featured { --cu: var(--ru); }
+.featured .corner-link {
+  right: calc(1.31 * var(--ru));
+  bottom: calc(12.07 * var(--ru));
+}
+
+
+/* ---------- Phones and portrait screens ----------
+   One screen can't hold both columns here, so the left column
+   fills the first screen and the projects sit below it. */
+@media (max-width: 720px), (max-aspect-ratio: 1/1) {
+  :root {
+    --u: min(calc(100vw / 150), 3.4px);
+    /* projects line up with the name's left edge */
+    --ru: calc((100vw - 25.2 * var(--u)) / 210.49);
+    --col-h: 100vh;
+  }
+  @supports (height: 100svh) {
+    :root { --col-h: 100svh; }
+  }
+
+  html, body { height: auto; }
+  body {
+    display: block;
+    place-items: normal;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .stage {
+    width: auto;
+    height: auto;
+    overflow: visible;
+  }
+
+  .intro-col {
+    position: relative;
+    width: auto;
+    overflow: hidden;
+  }
+  .intro { right: calc(12.6 * var(--u)); }
+  .intro-bar { display: none; }
+  body.more-open .intro-col {
+    height: auto;
+    overflow: visible;
+  }
+  body.more-open .intro {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    margin: calc(10.32 * var(--u)) calc(12.6 * var(--u)) 0;
+    transform: none;
+  }
+  .about {
+    width: auto;
+    max-width: 34em;
+    font-size: max(calc(5.29 * var(--u)), 14px);
+  }
+
+  .rule { display: none; }
+
+  .featured {
+    position: relative;
+    left: auto;
+    margin: 0 auto calc(10 * var(--ru));
+  }
+}
+
+/* Bigger tap targets on touch screens without changing the look */
+@media (pointer: coarse) {
+  .nav-btn::after,
+  .pill::after {
+    content: "";
+    position: absolute;
+    inset: calc(-1.8 * var(--u)) calc(-0.6 * var(--u));
+  }
+}
+
+/* People who turn animations off in their OS settings get the same
+   page with the bounce and sliding toned down. */
+@media (prefers-reduced-motion: reduce) {
+  .intro,
+  .arrow,
+  .nav-row.is-open .pill,
+  .pill {
+    transition-duration: 1ms !important;
+    transition-delay: 0s !important;
+  }
+  .about,
+  .about-open .about {
+    transition-delay: 0s !important;
+  }
+}
+
+
+/* ============================================================
+   All projects page
+   ============================================================ */
+
+.projects-page { --gu: var(--u); }   /* unit for the project grid */
+
+/* ---------- Left column: title and filters ---------- */
+
+.side {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(115.55 * var(--u));
+  height: 100%;
+  padding-left: calc(12.6 * var(--u));
+}
+
+.page-title {
+  margin: calc(10.32 * var(--u)) 0 0;
+  font-size: calc(17.64 * var(--u));
+  line-height: 1;
+  font-style: italic;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.title-rule {
+  width: calc(93.67 * var(--u));
+  height: calc(0.79 * var(--u));
+  margin: calc(7.38 * var(--u)) 0 0 calc(0.16 * var(--u));
+  background: var(--rule);
+}
+
+.filter-label {
+  margin: 0;
+  font-size: calc(6.35 * var(--u));
+  line-height: 1;
+  font-style: italic;
+  font-weight: 400;
+}
+.filter-label-date { margin-top: calc(5.45 * var(--u)); }
+.filter-label-tags { margin-top: calc(12.79 * var(--u)); }
+
+/* Date graph. The SVG is drawn in design units (1 = 1 unit), and
+   reaches back over the left margin so it lines up with the page. */
+.timeline {
+  display: block;
+  width: calc(115 * var(--u));
+  height: calc(45 * var(--u));
+  margin: calc(6.38 * var(--u)) 0 0 calc(-12.6 * var(--u));
+  overflow: visible;
+  font-family: var(--font);
+}
+.tl-area  { fill: url(#tl-fill); }
+.tl-hatch { fill: url(#tl-hatch); }
+.tl-axis,
+.tl-tick  { fill: none; stroke: var(--white); stroke-width: 0.265; }
+.tl-label { fill: var(--white); font-size: 4.59px; text-anchor: middle; }
+.timeline { cursor: default; }
+.tl-handle { cursor: ew-resize; outline: none; touch-action: none; }
+.tl-handle line { stroke: var(--white); stroke-width: 0.265; }
+.tl-flag  { fill: var(--white); stroke: var(--white); stroke-width: 0.265; }
+.tl-hit   { fill: transparent; }
+.tl-ring  { fill: none; stroke: var(--white); stroke-width: 0.5; opacity: 0; }
+.tl-handle:focus-visible .tl-ring { opacity: 1; }
+.timeline.dragging, .timeline.dragging * { cursor: ew-resize; }
+
+/* Tag buttons: grey with a soft glow; selected = white, moved to the front */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(4.07 * var(--u)) calc(4.7 * var(--u));
+  width: calc(100 * var(--u));
+  margin: calc(7.45 * var(--u)) 0 0 calc(0.37 * var(--u));
+}
+
+.tag {
+  height: calc(6.777 * var(--u));
+  padding: 0 0.58em;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: calc(4.94 * var(--u));
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--white);
+  background: var(--button);
+  box-shadow: 0 0 calc(1.33 * var(--u)) rgba(255, 255, 255, 0.75);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.tag:hover { background: #4a4a4a; }
+.tag[aria-pressed="true"] { color: var(--black); background: var(--white); }
+
+/* ---------- Right side: scrolling project grid ---------- */
+
+.grid-area {
+  --cu: var(--gu);
+  position: absolute;
+  left: calc(116.35 * var(--u));
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.grid-scroll {
+  position: absolute;
+  inset: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+.grid-scroll::-webkit-scrollbar { display: none; }
+
+/* Masonry: equal-width columns (3 on a computer, 2 on a phone), and each
+   tile is its cover's own shape, so heights vary and nothing is cropped.
+   all-projects.js puts each tile in the shortest column. */
+.grid {
+  box-sizing: content-box;
+  display: flex;
+  align-items: flex-start;
+  gap: calc(7.5 * var(--gu));
+  width: calc(251.7 * var(--gu));
+  padding: calc(23.41 * var(--gu)) 0 calc(45 * var(--gu)) calc(5.59 * var(--gu));
+}
+.grid-col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(7.5 * var(--gu));
+}
+
+.tile {
+  position: relative;
+  display: block;
+  aspect-ratio: var(--a, 1.5);
+  border-radius: calc(3.83 * var(--gu));
+  overflow: hidden;
+  background: #1a1a1a;
+  color: var(--white);
+  text-decoration: none;
+}
+.tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.tile:focus-visible { outline-offset: calc(-1.2 * var(--gu)); }
+
+/* A project with no picture: the tile (or home card) shows its title */
+.text-tile {
+  display: flex;
+  align-items: flex-end;
+  padding: calc(3.2 * var(--gu));
+  background: #141414;
+  box-shadow: inset 0 0 0 calc(0.79 * var(--gu)) #262626;
+}
+.tile-name {
+  font-size: calc(7.5 * var(--gu));
+  line-height: 1.05;
+  font-style: italic;
+  color: var(--white);
+}
+.card.text-tile {
+  padding: calc(6 * var(--ru));
+  color: var(--white);
+  text-decoration: none;
+}
+.card.text-tile .tile-name { font-size: calc(17.64 * var(--ru)); }
+
+/* Hovering a tile darkens it and shows the project's name */
+.tile-title {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 calc(3 * var(--gu)) calc(3.2 * var(--gu));
+  font-size: calc(6.35 * var(--gu));
+  line-height: 1.15;
+  color: rgba(255, 255, 255, 0.647);
+  background: rgba(0, 0, 0, 0.647);
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+.tile:hover .tile-title,
+.tile:focus-visible .tile-title { opacity: 1; }
+
+/* Custom scrollbar (only the thumb is drawn, like the design) */
+.scrollbar { position: absolute; }
+.grid-area .scrollbar {
+  left: calc(260.8 * var(--gu));
+  top: calc(13.9 * var(--gu));
+  bottom: calc(13.9 * var(--gu));
+  width: calc(1.64 * var(--gu));
+}
+.scrollbar[hidden] { display: none; }
+.scrollbar-thumb {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  border-radius: 999px;
+  background: var(--rule);
+  cursor: grab;
+  touch-action: none;
+  transition: background-color 150ms ease;
+}
+.scrollbar-thumb::before {                      /* easier to grab than it looks */
+  content: "";
+  position: absolute;
+  inset: 0 calc(-1.5 * var(--gu));
+}
+.scrollbar-thumb:hover,
+.scrollbar-thumb.dragging { background: #5a5a5a; }
+.scrollbar-thumb.dragging { cursor: grabbing; }
+
+.fade-bottom {
+  position: absolute;
+  left: calc(1.59 * var(--gu));
+  right: 0;
+  bottom: 0;
+  height: calc(37.45 * var(--gu));
+  pointer-events: none;
+  background: linear-gradient(to top, #000, rgba(0, 0, 0, 0));
+}
+
+.grid-area .corner-link {
+  right: calc(10.55 * var(--gu));
+  bottom: calc(12.07 * var(--gu));
+}
+
+/* Shown when no project matches the filters */
+.empty {
+  position: absolute;
+  left: calc(138.22 * var(--gu));
+  top: calc(51.59 * var(--gu));
+  margin: 0;
+  transform: translateX(-50%);
+  font-size: calc(6.35 * var(--gu));
+  line-height: 2;
+  font-style: italic;
+  text-align: center;
+  white-space: nowrap;
+}
+.empty[hidden] { display: none; }
+
+/* ---------- All projects page on phones and portrait screens ---------- */
+@media (max-width: 720px), (max-aspect-ratio: 1/1) {
+  .projects-page { --gu: calc((100vw - 25.2 * var(--u)) / 251.7); }
+
+  .side {
+    position: relative;
+    width: auto;
+    height: auto;
+    padding: 0 calc(12.6 * var(--u)) calc(14 * var(--u));
+  }
+  .tags { width: auto; }
+
+  .grid-area {
+    --cu: calc((100vw - 25.2 * var(--u)) / 210.49);
+    position: relative;
+    left: auto;
+    padding-bottom: calc(30 * var(--cu));
+  }
+  .grid-scroll {
+    position: static;
+    overflow: visible;
+  }
+  .grid { padding: 0 0 0 calc(12.6 * var(--u)); }
+  .tile-title { font-size: max(calc(6.35 * var(--gu)), 12px); }
+  .tile-name { font-size: max(calc(7.5 * var(--gu)), 15px); }
+  .scrollbar { display: none; }
+
+  .fade-bottom {
+    position: fixed;
+    left: 0;
+    height: calc(30 * var(--cu));
+  }
+  .grid-area .corner-link {
+    position: fixed;
+    right: calc(12.6 * var(--u));
+    bottom: calc(8 * var(--cu));
+  }
+  .empty {
+    position: static;
+    transform: none;
+    padding: calc(8 * var(--u)) calc(12.6 * var(--u));
+    font-size: max(calc(6.35 * var(--gu)), 14px);
+    white-space: normal;
+  }
+}
+
+
+/* "53 projects found": scrolls away with the grid */
+.found {
+  position: absolute;
+  top: calc(14.42 * var(--gu));
+  right: calc(10.55 * var(--gu));
+  margin: 0;
+  font-size: calc(4.23 * var(--gu));
+  line-height: 1;
+  font-style: italic;
+  white-space: nowrap;
+}
+@media (max-width: 720px), (max-aspect-ratio: 1/1) {
+  .found {
+    position: static;
+    padding: 0 calc(12.6 * var(--u)) calc(4 * var(--u));
+    text-align: right;
+    font-size: max(calc(4.23 * var(--gu)), 12px);
+  }
+}
+
+
+/* ---------- Project timeline (double click the date graph) ---------- */
+
+.tools { position: relative; display: flow-root; }
+.tl-hint {
+  position: absolute;
+  left: calc(0.27 * var(--u));
+  top: calc(14.39 * var(--u));
+  margin: 0;
+  font-size: calc(3.53 * var(--u));
+  line-height: 1;
+  font-style: italic;
+}
+.hint-tap { display: none; }
+@media (pointer: coarse) {
+  .hint-click { display: none; }
+  .hint-tap { display: inline; }
+}
+.tl-axis, .tl-tick { stroke-opacity: 0.377; }
+
+.tl-view {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  visibility: hidden;
+  pointer-events: none;
+}
+.tl-swapped .tl-view { visibility: visible; pointer-events: auto; }
+
+.tl-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;          /* only the graph itself reacts, not its whole frame */
+}
+.tlb-hit, .tlb-band { pointer-events: auto; }
+.tlb-area { transition: opacity 500ms ease; }
+.tlb-hatch { transition: opacity 600ms ease; }
+.tlb-axis { fill: none; stroke: var(--white); stroke-width: 0.265; stroke-opacity: 0.377; }
+.tlb-label { fill: var(--white); font-size: 6.35px; text-anchor: middle; }
+.tlb-labels { opacity: 0; transition: opacity 400ms ease; }
+.tlb-bands { opacity: 0; transition: opacity 700ms ease 150ms; }
+.tlb-bands.swap { opacity: 0 !important; transition-duration: 200ms; transition-delay: 0s; }
+.tlb-band { transition: opacity 200ms ease; }
+.tlb-band.dim { opacity: 0.25; }
+.tlb-column { fill: var(--white); fill-opacity: 0; pointer-events: none; transition: fill-opacity 150ms ease; }
+.tlb-column.on { fill-opacity: 0.08; }
+.tlb-hit { fill: transparent; }
+
+.tl-revealed .tlb-labels,
+.tl-revealed .tlb-bands { opacity: 1; }
+.tl-revealed .tlb-hatch { opacity: 0; }
+.tl-revealed .tlb-area { opacity: 0.4; }
+
+/* the words around the big graph */
+.tl-title,
+.tl-stats,
+.tl-modes,
+.tl-legend,
+.tl-readout,
+.tl-note {
+  position: absolute;
+  margin: 0;
+  opacity: 0;
+  transition: opacity 500ms ease;
+}
+.tl-revealed .tl-title { opacity: 1; transition-delay: 0ms; }
+.tl-revealed .tl-stats { opacity: 1; transition-delay: 120ms; }
+.tl-revealed .tl-modes,
+.tl-revealed .tl-legend { opacity: 1; transition-delay: 240ms; }
+.tl-revealed .tl-readout { opacity: 1; transition-delay: 360ms; }
+.tl-revealed .tl-note { opacity: 1; transition-delay: 480ms; }
+.tl-title {
+  left: calc(11.24 * var(--u));
+  top: calc(10.32 * var(--u));
+  font-size: calc(17.64 * var(--u));
+  line-height: 1;
+  font-style: italic;
+  font-weight: 400;
+}
+.tl-stats {
+  left: calc(12.79 * var(--u));
+  top: calc(33.5 * var(--u));
+  font-size: calc(5.29 * var(--u));
+  line-height: 1;
+  font-style: italic;
+}
+.tl-modes {
+  left: calc(52.93 * var(--u));
+  top: calc(50 * var(--u));
+  display: flex;
+  gap: calc(3 * var(--u));
+}
+.tl-legend {
+  left: calc(52.93 * var(--u));
+  top: calc(61 * var(--u));
+  right: calc(52.93 * var(--u));
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(2.5 * var(--u)) calc(6 * var(--u));
+}
+/* legend: just the name, in a muted version of its color */
+.tl-key {
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: calc(5.29 * var(--u));
+  line-height: 1.2;
+  color: var(--c);
+  background: none;
+  cursor: default;
+  transition: opacity 200ms ease;
+}
+.tl-key.dim { opacity: 0.3; }
+.tl-readout {
+  left: calc(52.93 * var(--u));
+  top: calc(168 * var(--u));
+  width: calc(275.14 * var(--u));
+  max-height: calc(34 * var(--u));
+  overflow: hidden;
+}
+.tl-readout-head {
+  margin: 0 0 calc(2 * var(--u));
+  font-size: calc(5.29 * var(--u));
+  line-height: 1;
+  font-style: italic;
+}
+.tl-readout-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(1.4 * var(--u)) calc(4 * var(--u));
+  font-size: calc(4.23 * var(--u));
+  line-height: 1.3;
+}
+.tl-item {
+  color: var(--white);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.tl-item::before {                    /* a dot in the band's color */
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.4em;
+  border-radius: 50%;
+  background: var(--c);
+}
+a.tl-item:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+.tl-note {
+  left: calc(12.79 * var(--u));
+  top: calc(212.11 * var(--u));
+  white-space: nowrap;                  /* always the two lines from the design */
+  font-size: calc(4.59 * var(--u));
+  line-height: 1.3;
+  font-style: italic;
+}
+
+/* while the timeline is open, the rest of the page steps aside */
+.tl-open .page-title,
+.tl-open .title-rule,
+.tl-open .filter-label,
+.tl-open .tl-hint,
+.tl-open .tags,
+.tl-open .rule,
+.tl-open .grid-scroll,
+.tl-open .scrollbar,
+.tl-open .empty {
+  opacity: 0 !important;
+  pointer-events: none;
+  transition: opacity 300ms ease !important;
+}
+.tl-open .timeline .tl-handle { opacity: 0; transition: opacity 250ms ease; }
+.timeline .tl-handle { transition: opacity 400ms ease; }
+.tl-swapped .timeline { visibility: hidden; }
+.tl-open .corner-link { width: calc(78.18 * var(--cu)); z-index: 30; }   /* stays above the timeline on phones */
+.corner-label { transition: opacity 180ms ease; }
+.corner-label.swap { opacity: 0 !important; }
+html.leaving .tl-view { opacity: 0; transition: opacity 240ms ease; }
+
+/* phones: the timeline fills the screen and scrolls */
+@media (max-width: 720px), (max-aspect-ratio: 1/1) {
+  .tl-view {
+    position: fixed;
+    z-index: 20;
+    overflow-y: auto;
+    padding: calc(10 * var(--u)) calc(12.6 * var(--u)) calc(40 * var(--u));
+    background: var(--black);
+  }
+  .tl-svg {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: calc(4 * var(--u)) 0;
+  }
+  .tl-title, .tl-stats, .tl-modes, .tl-legend, .tl-readout, .tl-note {
+    position: static;
+    width: auto;
+    max-height: none;
+    margin-bottom: calc(5 * var(--u));
+  }
+  .tl-legend { right: auto; }
+  .tlb-label { font-size: 9px; }
+  .tl-stats, .tl-readout-head { font-size: max(calc(5.29 * var(--u)), 14px); }
+  .tl-readout-list, .tl-key { font-size: max(calc(4.23 * var(--u)), 12px); }
+  .tl-note { white-space: normal; }
+  .tl-note { font-size: max(calc(4.59 * var(--u)), 12px); }
+}
+
+/* ============================================================
+   Project page (project.html?p=folder-name)
+   ============================================================ */
+
+/* ---------- Left panel: title, tags, text (scrolls on its own) ---------- */
+.info-panel {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(141.26 * var(--u));
+  height: 100%;
+}
+.info-scroll {
+  position: absolute;
+  inset: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  padding: 0 0 calc(20 * var(--u)) calc(12.3 * var(--u));
+}
+.info-scroll::-webkit-scrollbar { display: none; }
+
+.project-title {
+  width: calc(120.06 * var(--u));
+  margin: calc(9.42 * var(--u)) 0 0;
+  font-size: calc(var(--title-size, 17.64) * var(--u));
+  line-height: 1.1;
+  font-style: italic;
+  font-weight: 400;
+  overflow-wrap: break-word;
+}
+.project-rule {
+  width: calc(120.06 * var(--u));
+  height: calc(0.79 * var(--u));
+  margin: calc(7.88 * var(--u)) 0 0 calc(0.46 * var(--u));
+  background: var(--rule);
+}
+.project-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(4.07 * var(--u)) calc(4.7 * var(--u));
+  width: calc(120 * var(--u));
+  margin: calc(5.28 * var(--u)) 0 0 calc(0.67 * var(--u));
+  padding: 0;
+}
+.project-tags:empty { display: none; }
+.tag-static {                         /* looks like a tag button, but isn't one */
+  display: inline-flex;
+  align-items: center;
+  height: calc(6.777 * var(--u));
+  padding: 0 0.58em;
+  border-radius: 999px;
+  font-size: calc(4.94 * var(--u));
+  line-height: 1;
+  white-space: nowrap;
+  background: var(--button);
+  box-shadow: 0 0 calc(1.33 * var(--u)) rgba(255, 255, 255, 0.75);
+}
+.project-date {
+  margin: calc(4.36 * var(--u)) 0 0 calc(0.49 * var(--u));
+  font-size: calc(5.29 * var(--u));
+  line-height: 1.5;
+  font-style: italic;
+}
+.project-date:empty { display: none; }
+.project-date:empty + .project-text { margin-top: calc(4.59 * var(--u)); }
+.project-text {
+  width: calc(120.06 * var(--u));
+  margin: calc(7.61 * var(--u)) 0 0 calc(0.49 * var(--u));
+  font-size: calc(5.29 * var(--u));
+  line-height: 1.5;
+}
+.project-text p { margin: 0 0 1.5em; }
+.project-text p:last-child { margin-bottom: 0; }
+.project-text a,
+.media-caption a { color: inherit; text-underline-offset: 0.15em; }
+.project-text strong { font-weight: 700; }
+
+.info-panel .scrollbar {
+  left: calc(137.6 * var(--u));
+  top: calc(13.9 * var(--u));
+  bottom: calc(13.9 * var(--u));
+  width: calc(1.64 * var(--u));
+}
+
+/* ---------- Right panel: pictures, videos, PDFs (scrolls on its own) ---------- */
+.media-panel {
+  --cu: var(--u);
+  position: absolute;
+  left: calc(142.46 * var(--u));
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+.media-scroll {
+  position: absolute;
+  inset: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+.media-scroll::-webkit-scrollbar { display: none; }
+
+.media {
+  box-sizing: content-box;
+  width: calc(210.49 * var(--u));
+  padding: calc(10.73 * var(--u)) 0 calc(36 * var(--u)) calc(12.93 * var(--u));
+}
+
+/* A row holds 1 or more items side by side, all the same height
+   (each takes width in proportion to its shape, --a = width / height) */
+.media-row {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(10.29 * var(--u));
+  margin-bottom: calc(7.5 * var(--u));
+  opacity: 0;
+  transform: translateY(calc(2.5 * var(--u)));
+  transition: opacity 900ms ease, transform 1000ms cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+.media-row.in { opacity: 1; transform: none; }
+.media-row.hero { transform: none; }
+
+.media-item {
+  flex: var(--a, 1.5) 1 0;
+  min-width: 0;
+  margin: 0;
+}
+/* A single tall item doesn't get stretched to the full width */
+.media-row.single .media-item {
+  flex: 0 1 auto;
+  width: min(100%, calc(var(--a, 1.5) * 205 * var(--u)));
+}
+
+.media-box {
+  position: relative;
+  aspect-ratio: var(--a, 1.5);
+  border-radius: calc(3.83 * var(--u));
+  overflow: hidden;
+  background: #111;
+}
+.media-row.hero .media-box { border-radius: calc(4.82 * var(--u)); }
+.media-row.hero.wait .media-box { visibility: hidden; }   /* the growing copy covers it */
+.media-row.hero .media-caption { transition: opacity 900ms ease; }
+.media-row.hero.wait .media-caption { opacity: 0; }
+
+.media-box img,
+.media-box video,
+.media-box iframe {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.media-box img { object-fit: cover; }
+.media-box video { object-fit: contain; background: #000; }
+.media-box.pdf {
+  border: calc(0.79 * var(--u)) solid var(--rule);
+  background: #1a1a1a;
+}
+.media-missing {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1em;
+  text-align: center;
+  font-size: calc(4.23 * var(--u));
+  color: #8a8a8a;
+}
+
+.media-caption {
+  margin: calc(1.1 * var(--u)) 0 0 calc(0.9 * var(--u));
+  font-size: calc(5.29 * var(--u));
+  line-height: 1.5;
+  font-style: italic;
+}
+.media-caption .open-link { opacity: 0.7; white-space: nowrap; }
+
+/* Slideshow: slides fade, arrows and dots below the frame */
+.slideshow .media-box { background: #0d0d0d; }
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 450ms ease;
+}
+.slide.on { opacity: 1; }
+.slide img { object-fit: contain; }
+.slide-controls {
+  display: flex;
+  align-items: center;
+  gap: calc(3 * var(--u));
+  margin: calc(2 * var(--u)) 0 0 calc(0.9 * var(--u));
+}
+.slide-controls[hidden] { display: none; }
+.slide-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(9 * var(--u));
+  height: calc(6.777 * var(--u));
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  color: var(--white);
+  background: var(--button);
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+.slide-arrow:hover { background: #4a4a4a; }
+.slide-arrow svg {
+  width: calc(3.6 * var(--u));
+  height: calc(1.8 * var(--u));
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 0.265;
+  overflow: visible;
+}
+.slide-arrow.prev svg { transform: rotate(180deg); }
+.slide-dots { display: flex; gap: calc(2.2 * var(--u)); }
+.slide-dot {
+  width: calc(1.944 * var(--u));
+  height: calc(1.944 * var(--u));
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--white);
+  opacity: 0.377;
+  cursor: pointer;
+}
+.slide-dot[aria-current="true"] { opacity: 1; }
+.media-caption em { font-style: normal; }   /* *words* in an italic caption stand out upright */
+
+.media-panel .scrollbar {
+  left: calc(234.77 * var(--u));
+  top: calc(13.9 * var(--u));
+  bottom: calc(13.9 * var(--u));
+  width: calc(1.64 * var(--u));
+}
+
+.project-page .corner-link {
+  right: calc(10.55 * var(--cu));
+  bottom: calc(12.07 * var(--cu));
+  width: calc(78.18 * var(--cu));
+  padding-left: calc(4.74 * var(--cu));
+}
+
+/* ---------- Project page on phones and portrait screens ---------- */
+@media (max-width: 720px), (max-aspect-ratio: 1/1) {
+  .info-panel {
+    position: relative;
+    width: auto;
+    height: auto;
+  }
+  .info-scroll {
+    position: static;
+    overflow: visible;
+    padding: 0 calc(12.6 * var(--u)) calc(10 * var(--u));
+  }
+  .project-title,
+  .project-rule,
+  .project-tags,
+  .project-text { width: auto; }
+  .project-text { font-size: max(calc(5.29 * var(--u)), 14px); }
+
+  .media-panel {
+    --cu: calc((100vw - 25.2 * var(--u)) / 210.49);
+    position: relative;
+    left: auto;
+    padding-bottom: calc(30 * var(--cu));
+  }
+  .media-scroll {
+    position: static;
+    overflow: visible;
+  }
+  .media {
+    width: auto;
+    padding: 0 calc(12.6 * var(--u));
+  }
+  .media-caption { font-size: max(calc(5.29 * var(--u)), 13px); }
+  .project-page .scrollbar { display: none; }
+  .project-page .corner-link {
+    position: fixed;
+    right: calc(12.6 * var(--u));
+    bottom: calc(8 * var(--cu));
+  }
+}
+
+/* ============================================================
+   Message page (portfolio.html, "coming soon"), styled like the
+   "no projects found" message
+   ============================================================ */
+.message-page { --cu: var(--u); }
+.message {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  font-size: calc(6.35 * var(--u));
+  line-height: 2;
+  font-style: italic;
+  text-align: center;
+  white-space: nowrap;
+}
+.message-page .corner-link {
+  right: calc(10.55 * var(--u));
+  bottom: calc(12.07 * var(--u));
+}
+@media (max-width: 720px), (max-aspect-ratio: 1/1) {
+  .message-page .stage { min-height: 100svh; }
+  .message {
+    width: calc(100% - 25.2 * var(--u));
+    font-size: max(calc(6.35 * var(--u)), 15px);
+    white-space: normal;
+  }
+  .message-page .corner-link {
+    position: fixed;
+    right: calc(12.6 * var(--u));
+    bottom: calc(14 * var(--u));
+  }
+}
+
+/* Only shown while previewing with Live Server: problems with project folders.
+   Starts as a small button; click it to see the list. */
+.dev-problems {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 100;
+  max-width: min(480px, calc(100vw - 24px));
+  border: 1px solid #a8741a;
+  border-radius: 8px;
+  background: #2b1d00;
+  color: #ffd27a;
+  font: 13px/1.45 system-ui, sans-serif;
+}
+.dev-toggle {
+  padding: 6px 12px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.dev-toggle::before { content: "⚠ "; }
+.dev-problems.open .dev-toggle::after { content: "  (hide)"; font-weight: 400; }
+.dev-list {
+  max-height: 40vh;
+  overflow: auto;
+  padding: 0 14px 10px;
+}
+.dev-list ul { margin: 6px 0 0; padding-left: 18px; }
+
+
+/* ============================================================
+   Entrance and exit animations (timing lives in transitions.js,
+   main.js and all-projects.js). Without JavaScript nothing is
+   hidden, because the "js" class is never added.
+   ============================================================ */
+
+html.js [data-step] {
+  opacity: 0;
+  transition: opacity 1000ms ease;
+}
+html.js .corner-link {
+  transition: opacity 1000ms ease, background-color 180ms ease, width 800ms cubic-bezier(0.65, 0, 0.35, 1);
+}
+html.hold-rule .corner-link { width: calc(var(--pill-from) * var(--cu)); }
+
+html.js.s1 [data-step="1"],
+html.js.s2 [data-step="2"],
+html.js.s3 [data-step="3"],
+html.js.s4 [data-step="4"] { opacity: 1; }
+
+/* Arriving from the other page: the corner button never left */
+html.js.arrived .corner-link { opacity: 1; }
+
+/* Project tiles appear one by one */
+.tile-item {
+  opacity: 0;
+  transform: translateY(calc(2.5 * var(--gu)));
+  transition: opacity 800ms ease, transform 900ms cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+.tile-item.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Switching pages ----------
+   Leaving: the content fades out and drifts the way the divider is
+   about to go (--leave-dir: -1 left, 1 right). The divider and the
+   corner button stay.
+   Arriving: the divider slides over from its old spot (--rule-from
+   units away) and the new content rides along with it: it starts
+   shifted by the same amount and slides into place with the same
+   timing while it fades in, so it never crosses the divider. */
+
+@keyframes ride { from { translate: calc(var(--rule-from, 0) * var(--u)) 0; } }
+
+html.arrived .slides {
+  animation: ride 800ms cubic-bezier(0.65, 0, 0.35, 1) backwards;
+  animation-play-state: paused;
+}
+html.arrived.go .slides { animation-play-state: running; }
+
+html.js.leaving [data-step]:not(.corner-link),
+html.js.leaving .tile-item,
+html.js.leaving .media-row {
+  opacity: 0 !important;
+  transition: opacity 240ms ease, translate 260ms cubic-bezier(0.5, 0, 0.75, 0) !important;
+}
+html.js.leaving .slides {
+  translate: calc(var(--leave-dir, 0) * 12 * var(--u)) 0;
+  transition: translate 260ms cubic-bezier(0.5, 0, 0.75, 0);
+}
+
+/* A clicked tile's picture, on its way to becoming the project's big image */
+.expand-clone {
+  position: fixed;
+  z-index: 50;
+  overflow: hidden;
+  pointer-events: none;
+  background: #1a1a1a;
+}
+.expand-clone img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Phones: no divider, so nothing rides along with it */
+@media (max-width: 720px), (max-aspect-ratio: 1/1) {
+  html.arrived .slides { animation: none; }
+  html.js.leaving .slides { translate: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rule { transition: none; }
+  .tile-item { transform: none; }
+  html.arrived .slides { animation: none; }
+  html.js.leaving .slides { translate: none; }
+}

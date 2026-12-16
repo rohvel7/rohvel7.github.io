@@ -1,0 +1,15 @@
+# What each line means: see projects/_template/project.txt
+
+title: Playing Cards
+date: 2024-present
+tags: graphic design
+cover: playing-cards.jpg
+featured: no
+
+== text ==
+A set of highly symbolic specialty playing cards inspired by spy fiction and Theory11. Eventually will include 18 unique face cards (J, Q, K, A, 2 Jokers) and custom number cards.
+
+Completion date: hopefully early 2027
+
+== media ==
+playing-cards.jpg

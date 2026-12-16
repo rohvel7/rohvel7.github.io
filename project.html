@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-page="project">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rohit Velankar</title>
+  <meta name="description" content="A project by Rohit Velankar, engineer and designer based in Pittsburgh.">
+  <script src="js/arrive.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/content.js" defer></script>
+  <script src="js/transitions.js" defer></script>
+  <script src="js/scrollbar.js" defer></script>
+  <script src="js/project.js" defer></script>
+</head>
+<body class="project-page">
+  <!-- if you clicked a tile, its picture is put back on screen right away -->
+  <script>window.placeExpandClone();</script>
+
+  <!-- One page for every project: project.html?p=folder-name reads
+       projects/folder-name/project.txt. Nothing here needs editing. -->
+  <main class="stage">
+
+    <!-- LEFT: title, tags, text (scrolls on its own if the text is long) -->
+    <section class="info-panel slides" aria-label="About this project">
+      <div class="info-scroll" id="info-scroll">
+        <div>
+          <h1 class="project-title" id="title" data-step="1"></h1>
+          <div class="project-rule" data-step="2"></div>
+          <ul class="project-tags" id="tags" data-step="2" aria-label="Tags"></ul>
+          <p class="project-date" id="date" data-step="2"></p>
+          <div class="project-text" id="text" data-step="3"></div>
+        </div>
+      </div>
+      <div class="scrollbar" id="info-bar" aria-hidden="true"><div class="scrollbar-thumb"></div></div>
+    </section>
+
+    <div class="rule" aria-hidden="true"></div>
+
+    <!-- RIGHT: pictures, videos, PDFs (scrolls on its own) -->
+    <section class="media-panel" aria-label="Pictures and files">
+      <div class="media-scroll" id="media-scroll">
+        <div class="media" id="media"></div>
+      </div>
+      <div class="scrollbar" id="media-bar" aria-hidden="true"><div class="scrollbar-thumb"></div></div>
+      <a class="corner-link" href="all-projects.html" data-transition="projects" data-back data-step="1"><span class="corner-label" data-step="1">return to projects</span></a>
+    </section>
+
+  </main>
+</body>
+</html>

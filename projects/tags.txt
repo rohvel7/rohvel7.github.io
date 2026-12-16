@@ -1,0 +1,20 @@
+# Every tag, one per line, in the order "filter by tags" shows them.
+# A project's tags must be spelled exactly like these.
+
+architecture
+physics
+graphic design
+materials science
+fiction writing
+nonfiction writing
+visual art
+sketching
+design club
+computation
+lasers
+collaborative
+class project
+single-day project
+competition
+apparel
+commissioned

@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Picture Frame
+date: 2023
+tags: lasers, visual art, single-day project
+cover: picture-frame.jpg
+featured: no
+
+== text ==
+Experimenting with a one-piece fold-out stand.
+
+== media ==
+picture-frame.jpg

@@ -1,0 +1,17 @@
+# What each line means: see projects/_template/project.txt
+
+title: JA ⨯ Rohit
+date: 2023-2025
+tags: graphic design, collaborative
+cover: ja-x-rohit-1.jpg
+featured: no
+
+== text ==
+A legendary partnership. Coming soon to a fast food establishment near you.
+
+== media ==
+slide: ja-x-rohit-1.jpg
+slide: ja-x-rohit-2.jpg
+slide: ja-x-rohit-3.jpg
+slide: ja-x-rohit-4.jpg
+slide: ja-x-rohit-5.jpg

@@ -1,0 +1,15 @@
+# What each line means: see projects/_template/project.txt
+
+title: F1 Keychains
+date: 2024
+tags: lasers, visual art, single-day project
+cover: f1-keychains.jpg
+featured: no
+
+== text ==
+Made from laser cut acrylic.
+
+Makes Ferrari look good because they can't do it on track.
+
+== media ==
+f1-keychains.jpg

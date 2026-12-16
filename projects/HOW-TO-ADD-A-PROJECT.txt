@@ -1,0 +1,29 @@
+HOW TO ADD A PROJECT
+====================
+
+1. Copy the _template folder (inside this projects folder) and rename
+   the copy. Lowercase letters, numbers and dashes only, no spaces:
+   for example  steel-chair
+
+2. Drop the project's pictures (and any PDFs or videos) into it.
+   Keep file names lowercase with no spaces, like photo-1.jpg.
+   (Your computer doesn't care about capital letters, but the live
+   website does: Photo-1.JPG and photo-1.jpg are different files there.)
+   Pictures around 2000 pixels wide, saved as JPG, load quickly.
+
+3. Open project.txt in the new folder and fill it in. The notes in it
+   explain every line.
+
+4. Add the folder name on its own line in projects/list.txt.
+
+5. Check it with Live Server. While you're previewing, a small box in
+   the bottom-left corner points out mistakes (a folder missing from
+   list.txt, a tag that isn't in tags.txt, a file name that doesn't
+   match). Visitors to the real site never see that box.
+
+6. Upload to GitHub as usual. The home page, the all-projects page,
+   the date graph and the tag filters all update by themselves.
+
+To add a new tag, add it to projects/tags.txt.
+To hide a project without deleting it, put a # in front of its line in
+projects/list.txt.

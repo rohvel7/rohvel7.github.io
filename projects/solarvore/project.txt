@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Solarvore
+date: 2025
+tags: fiction writing
+featured: no
+hover: short story
+
+== text ==
+In a quiet upper-middle class suburb, Katie just wants to be left alone in the sun for the entire school break, where she can hopefully hit her weight goals. However, when the suburban moms invite her to play pickleball, she is forced to endure their implied judgement of her body and her choices.
+
+== media ==
+https://docs.google.com/document/d/17HBQZ50-LK6uOOrhb7tnAxDGyeIBLyGAV1A0s4BjYAg/edit?usp=sharing

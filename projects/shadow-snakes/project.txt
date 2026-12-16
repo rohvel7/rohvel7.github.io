@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Shadow Snakes
+date: 2023
+tags: graphic design, commissioned
+cover: shadow-snakes.jpg
+featured: no
+
+== text ==
+A logo developed for one of the University of Pittsburgh's eclipse research groups.
+
+== media ==
+shadow-snakes.jpg

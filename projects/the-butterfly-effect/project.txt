@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: The Butterfly Effect
+date: 2024
+tags: fiction writing
+featured: no
+hover: short story
+
+== text ==
+The common sci-fi trope of the "Butterfly Effect" is challenged by this piece, which tells the story of a Mesopotamian boy who picks up a pen mistakenly left behind by time traveling anthropologists. When security forces from the future are deployed to prevent a threat to the timeline in the form of introducing a modern object to the ancient world, they find that the threat is not what it seems.
+
+== media ==
+# TODO: paste the Google Docs link here, on its own line

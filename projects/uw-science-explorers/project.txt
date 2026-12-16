@@ -1,0 +1,17 @@
+# What each line means: see projects/_template/project.txt
+
+title: UW Science Explorers
+date: 2025
+tags: graphic design, commissioned
+cover: uw-science-explorers.jpg
+featured: no
+
+== text ==
+Logo made for the University of Washington Science Explorers, an after-school science program for 4th and 5th grade students, taught by UW graduate students.
+
+One challenge was introducing simplicity and neatness without ending up with something sterile and lacking character (see: Camp Invention) This logo improves upon an old, busy brand by integrating a classic wordmark with a sleek but playful design.
+
+Please Note: Due to technical difficulties, the UW Science Explorers website has not been updated with the most recent logo, however I can confirm it has been used in recent print media.
+
+== media ==
+uw-science-explorers.jpg

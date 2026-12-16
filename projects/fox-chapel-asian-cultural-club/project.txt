@@ -1,0 +1,19 @@
+# What each line means: see projects/_template/project.txt
+
+title: Fox Chapel Asian Cultural Club
+date: 2024
+tags: graphic design, commissioned, apparel
+cover: asian-cultural-club-1.jpg
+featured: no
+
+== text ==
+Merchandise designed and printed for the Asian Cultural Club. Inspired by and including Asian culinary arts, modern pop culture, and traditional imagery. Almost completely hand-illustrated.
+
+Lots of easter eggs!
+
+== media ==
+asian-cultural-club-1.jpg
+
+asian-cultural-club-2.jpg
+
+asian-cultural-club-3.jpg

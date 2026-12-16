@@ -1,0 +1,19 @@
+# What each line means: see projects/_template/project.txt
+
+title: CAD Architecture: Row House
+date: 2024
+tags: architecture, competition, single-day project
+cover: cad-arch-row-house.jpg
+featured: no
+
+== text ==
+CAD Architecture is a competition within the Technology Student Association in which students are challenged to develop a solution to an architectural prompt in a limited amount of time, and deliver a series of architectural drawings.
+
+This was my first attempt at the competition, and I did not have any experience with Autodesk Revit, so I competed using a 2D vector graphics software. In an architecture competition. I would not recommend it.
+
+The prompt was to design a row house, and there were some specifications as to how many bedrooms, bathrooms, etc... and what the minimum and maximum square footage must be.
+
+This was my submission, made in 2 hours, which scored 4th place (out of 7).
+
+== media ==
+cad-arch-row-house.jpg

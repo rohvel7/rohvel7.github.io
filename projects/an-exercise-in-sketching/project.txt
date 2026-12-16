@@ -1,0 +1,15 @@
+# What each line means: see projects/_template/project.txt
+
+title: An Exercise in Sketching
+date: 2026
+tags: nonfiction writing
+cover: exercise-in-sketching.jpg
+featured: no
+
+== text ==
+A reflection on practicing sketching by observation in South Korea.
+
+[Read it on Substack](https://open.substack.com/pub/rohvel7/p/an-exercise-in-sketching)
+
+== media ==
+exercise-in-sketching.jpg

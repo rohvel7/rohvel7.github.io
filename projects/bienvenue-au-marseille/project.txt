@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Bienvenue au Marseille
+date: 2023
+tags: graphic design
+cover: bienvenue-au-marseille.jpg
+featured: no
+
+== text ==
+My first attempt at what is no longer graphic design but digital art. Inspired by my trip to Marseille, France, and the many varieties of street art I saw there.
+
+== media ==
+bienvenue-au-marseille.jpg

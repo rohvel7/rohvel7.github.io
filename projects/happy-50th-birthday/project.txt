@@ -1,0 +1,13 @@
+# What each line means: see projects/_template/project.txt
+
+title: Happy 50th Birthday
+date: 2021
+tags: lasers, visual art, single-day project
+cover: happy-50th-birthday.jpg
+featured: no
+
+== text ==
+Includes lights inside - no photo unfortunately :(
+
+== media ==
+happy-50th-birthday.jpg

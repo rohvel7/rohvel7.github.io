@@ -1,0 +1,17 @@
+# What each line means: see projects/_template/project.txt
+
+title: Life and Death
+date: 2024
+tags: graphic design, apparel
+cover: life-and-death-1.jpg
+featured: no
+
+== text ==
+This series was inspired by a Mesoamerican Jade carving I saw at the British Museum. Only half of the carving was intact, so I drew from this and other artifacts on display to imagine what the other half of this piece may have looked like. It then transformed into a fictional museum style poster and later some other works including an embroidered t-shirt.
+
+Created in Inkscape.
+
+== media ==
+slide: life-and-death-1.jpg
+slide: life-and-death-2.jpg
+slide: life-and-death-3.jpg

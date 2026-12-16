@@ -1,0 +1,16 @@
+# What each line means: see projects/_template/project.txt
+
+title: The Rocket Series
+date: 2023
+tags: graphic design, apparel
+cover: rocket-series-original.jpg
+featured: no
+
+== text ==
+Inspired by traditional Japanese printmaking, this piece is a fusion between the traditional and the futuristic.
+
+== media ==
+rocket-series-original.jpg | The original design. Created in Inkscape.
+
+rocket-series-simplified.jpg | A simplified version suitable for vinyl heat press on a t-shirt.
+rocket-series-single-color.jpg | A single-color version suitable for vinyl heat press on a t-shirt. Sorry for the poor quality photo.

@@ -1,0 +1,23 @@
+# What each line means: see projects/_template/project.txt
+
+title: CAD Architecture: Rental Property
+date: 2025
+tags: architecture, competition, single-day project
+cover: cad-arch-rental-property.jpg
+featured: no
+
+== text ==
+CAD Architecture is a competition within the Technology Student Association in which students are challenged to develop a solution to an architectural prompt in a limited amount of time, and deliver a series of architectural drawings.
+
+This was my fourth attempt at the competition, at the TSA National Conference in Nashville, Tennessee.
+
+Given the situation of an existing property with a home and a detached workshop, students were challenged to convert the property into a rental property.
+
+My submission, made in 3.5 hours, proposes keeping the initial structure, converting the detached workshop into an office, and a ranch-style main house that separates open and private spaces.
+
+With this project, I scored 9th place among 40 students at the National Conference.
+
+== media ==
+cad-arch-rental-property.jpg
+
+cad-arch-rental-property.pdf | The full set of drawings.
