@@ -3,7 +3,7 @@
 title: Playing Cards
 date: 2024-present
 tags: graphic design
-cover: playing-cards.jpg
+cover: playing-cards-protagonist-1.jpg
 featured: no
 
 == text ==
@@ -12,4 +12,8 @@ A set of highly symbolic specialty playing cards inspired by spy fiction and The
 Completion date: hopefully early 2027
 
 == media ==
-playing-cards.jpg
+slide: playing-cards-protagonist-1.jpg
+slide: playing-cards-pilot-2.jpg
+slide: playing-cards-president-3.jpg
+slide: playing-cards-drink-4.jpg
+slide: playing-cards-joker-5.jpg

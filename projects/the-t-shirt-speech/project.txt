@@ -3,7 +3,7 @@
 title: The T-Shirt Speech
 date: 2025
 tags: nonfiction writing
-cover: t-shirt-speech.jpg
+cover: tshirt-speech.jpg
 featured: no
 
 == text ==
@@ -12,4 +12,4 @@ A transcript of the speech I gave at the 2025 Fox Chapel Area High School commen
 [Read it on Substack](https://substack.com/@rohvel7/note/p-165511895)
 
 == media ==
-t-shirt-speech.jpg | Image credit: Sangmin "Tim" Park
+tshirt-speech.jpg | Image credit: Sangmin "Tim" Park

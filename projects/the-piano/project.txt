@@ -3,11 +3,13 @@
 title: The Piano
 date: 2022
 tags: lasers, visual art
-cover: the-piano.jpg
+cover: piano-1.jpg
 featured: no
 
 == text ==
 Made as a gift for my Piano instructor to commemorate 10 years of taking lessons. Made from ~30 pieces of laser engraved and cut Baltic Birch plywood. Implementing "bendy wood".
 
 == media ==
-the-piano.jpg
+piano-1.jpg
+
+piano-2.jpg

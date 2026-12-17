@@ -3,13 +3,15 @@
 title: Tapestry
 date: 2024-2025
 tags: graphic design, apparel, collaborative
-cover: tapestry-bauhaus.jpg
+cover: tapestry-1.jpg
 featured: no
 
 == text ==
 Two designs for the merchandise and branding of Fox Chapel Area High School's Tapestry Literary Arts Magazine.
 
 == media ==
-tapestry-bauhaus.jpg | **Bauhaus Style.** Inspired by Dutch artist Piet Mondrian and the Bauhaus movement. This was the design that was ultimately adopted and printed. Yes, it's a cat.
+tapestry-1.jpg | **Bauhaus Style.** Inspired by Dutch artist Piet Mondrian and the Bauhaus movement. This was the design that was ultimately adopted and printed.
 
-tapestry-graffiti.jpg | **Graffiti Style.** Inspired by young urban voices, and outbursts of culture and social change. This one was not accepted for the overall design, but the stickers were so popular that I have none left to show pictures of.
+tapestry-graffiti-1.jpg | **Graffiti Style.** Inspired by young urban voices, and outbursts of culture and social change. This one was not accepted for the overall design, but the stickers were so popular that I have none left to show pictures of.
+
+tapestry-graffiti-2.jpg

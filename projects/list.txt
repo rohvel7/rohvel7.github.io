@@ -34,7 +34,6 @@ pitt-bec
 ja-x-rohit
 fox-chapel-asian-cultural-club
 fox-chapel-cricket-club
-fox-chapel-black-student-union
 tech-trained-by-teens
 
 # --- writing: nonfiction
@@ -60,7 +59,6 @@ the-piano
 rainier
 happy-50th-birthday
 f1-keychains
-picture-frame
 
 # --- sketching
 korea-sketching

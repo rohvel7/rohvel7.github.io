@@ -3,11 +3,12 @@
 title: Pitt BEC
 date: 2024
 tags: graphic design, commissioned, apparel
-cover: pitt-bec.jpg
+cover: behavioral-economics-1.jpg
 featured: no
 
 == text ==
 Custom Embroidered/Printed Merchandise for the University of Pittsburgh Behavioral Economics Club
 
 == media ==
-pitt-bec.jpg
+behavioral-economics-1.jpg
+behavioral-economics-2.jpg

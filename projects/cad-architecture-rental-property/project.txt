@@ -3,7 +3,7 @@
 title: CAD Architecture: Rental Property
 date: 2025
 tags: architecture, competition, single-day project
-cover: cad-arch-rental-property.jpg
+cover: cad-arch-rental.jpg
 featured: no
 
 == text ==
@@ -18,6 +18,6 @@ My submission, made in 3.5 hours, proposes keeping the initial structure, conver
 With this project, I scored 9th place among 40 students at the National Conference.
 
 == media ==
-cad-arch-rental-property.jpg
+cad-arch-rental.jpg
 
-cad-arch-rental-property.pdf | The full set of drawings.
+cad-arch-rental-drawings.pdf | The full set of drawings.

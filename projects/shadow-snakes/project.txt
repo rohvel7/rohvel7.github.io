@@ -3,11 +3,13 @@
 title: Shadow Snakes
 date: 2023
 tags: graphic design, commissioned
-cover: shadow-snakes.jpg
+cover: shadow-snake-1.jpg
 featured: no
 
 == text ==
 A logo developed for one of the University of Pittsburgh's eclipse research groups.
 
 == media ==
-shadow-snakes.jpg
+shadow-snake-1.jpg
+
+shadow-snake-2.jpg

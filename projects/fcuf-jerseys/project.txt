@@ -3,7 +3,7 @@
 title: FCUF Jerseys
 date: 2024-2025
 tags: graphic design, apparel, commissioned
-cover: fcuf-jerseys.jpg
+cover: fcuf-jerseys-cover.jpg
 featured: no
 
 == text ==
@@ -12,4 +12,8 @@ Team jerseys designed for the 25th anniversary year of the Fox Chapel Ultimate F
 Huck bid.
 
 == media ==
-fcuf-jerseys.jpg
+fcuf-jerseys-cover.jpg
+
+fcuf-jerseys-1.jpg
+
+fcuf-jerseys-2.jpg

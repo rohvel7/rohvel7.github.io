@@ -3,15 +3,15 @@
 title: Collision Literary Magazine
 date: 2025-present
 tags: graphic design, collaborative
-cover: collision.jpg
+cover: collision-cover.jpg
 featured: no
 
 == text ==
 Made for the University of Pittsburgh's [Collision Literary Magazine](https://collision.pitt.edu).
 
-Second photo is an early alternate version of the design.
-
 == media ==
-collision.jpg
+collision-cover.jpg
 
-collision-alternate.jpg | An early alternate version of the design.
+collision-poster.jpg
+
+collision-stickers.jpg

@@ -19,3 +19,5 @@ I scored 2nd place (out of ~40) at the Pennsylvania state conference.
 
 == media ==
 cad-arch-duplex.jpg
+
+cad-arch-duplex-drawings.pdf | The full set of drawings.
